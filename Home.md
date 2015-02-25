@@ -14,11 +14,13 @@ Code for Namie掲示板
 
 ### 浪江町役場
 * [タブレット端末配布事業について](http://www.town.namie.fukushima.jp/soshiki/2/201405tablet.html)
+* [浪江町復興推進課 - YouTube](https://www.youtube.com/channel/UCSeFpozPKXTm_frDTqccxpQ)
 
 ### Code for Namie
 * [Code for Namie サイト](http://codefornamie.org/)
 * [Code for Namie 応援団 (Facebookページ) ](https://www.facebook.com/groups/codefornamie/)
-* [Code for Namie まとめ (GitHub)](https://www.facebook.com/groups/codefornamie/)
+* [Code for Namie まとめサイト (GitHub)](https://www.facebook.com/groups/codefornamie/)
+* [Code for Namie - Flickr](https://www.flickr.com/photos/125466083@N05/)
 
 ----
 
